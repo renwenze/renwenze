@@ -5,13 +5,14 @@
 
   <h3 align="left">Introduction</h3>
 
-- 🌱 I’m currently learning **Artificial intelligence** at **SouthEast University** and [**Pmlabs**](https://www.pmlabs.com.cn/) in Nanjing.
+- 🌱 I’m currently learning **HCI** at **SouthEast University** and [**Pmlabs**](https://www.pmlabs.com.cn/) in Nanjing.
+- - 🍻 🇨🇳 [SEU](https://www.seu.edu.cn),  _PhD in  Cyberspace Security_
 - 🍻 🇨🇳 [SEU](https://www.seu.edu.cn),  _MSc in  Cyberspace Security_
 - 🍻 🇨🇳 [XUPT](http://www.xupt.edu.cn/) _BSc in IOT Engineering_
 - ⚡ C++ / Python.
 - ✍️ [Blogger](http://www.super2en.top/)
 - 🏃 football / outdoor
-- 🔭 My research interests now are **Deep Learning** and **Natural Language Processing**.
+- 🔭 My research interests now are **Deep Learning** and **LLM-Based Agent**.
 - 📫 How to reach me: 2wr@seu.edu.cn
 
 
