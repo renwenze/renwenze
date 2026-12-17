@@ -6,7 +6,7 @@
   <h3 align="left">Introduction</h3>
 
 - 🌱 I’m currently learning **HCI** at **SouthEast University** and [**Pmlabs**](https://www.pmlabs.com.cn/) in Nanjing.
-- - 🍻 🇨🇳 [SEU](https://www.seu.edu.cn),  _PhD in  Cyberspace Security_
+-  🍻 🇨🇳 [SEU](https://www.seu.edu.cn),  _PhD in  Cyberspace Security_
 - 🍻 🇨🇳 [SEU](https://www.seu.edu.cn),  _MSc in  Cyberspace Security_
 - 🍻 🇨🇳 [XUPT](http://www.xupt.edu.cn/) _BSc in IOT Engineering_
 - ⚡ C++ / Python.
